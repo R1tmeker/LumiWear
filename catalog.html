@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — LumiWear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+    <main class="page">
+      <section class="hero" style="margin-bottom: 10px">
+        <div class="hero-inner">
+          <div>
+            <span class="tagline">Каталог</span>
+            <h1>Выберите образ под ваш ритм</h1>
+            <p class="muted">
+              Смешивайте спортивные технологии, мягкие фактуры и лаконичные силуэты. Подберите цвета и размеры через фильтры — и сразу собирайте корзину.
+            </p>
+            <div class="hero-actions">
+              <span class="pill">Доставим за 1–2 дня</span>
+              <span class="pill">XS — XL</span>
+              <span class="pill">Поддержка 24/7</span>
+            </div>
+          </div>
+          <div class="surface-card">
+            <div class="badge">Выбор покупателей</div>
+            <h3 style="margin: 10px 0 6px">Базовые + Спорт</h3>
+            <p class="muted">Худи, карго и футболки, которые легко комбинировать.</p>
+            <a class="btn primary" href="#catalog">Смотреть товары</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog">
+        <div class="catalog-head">
+          <h2>Товары</h2>
+          <div class="badge">Фильтры обновляют каталог мгновенно</div>
+          <div id="product-count" class="pill">0 товаров</div>
+        </div>
+        <div class="filters">
+          <div class="filter-control">
+            <label for="filter-category">Категория</label>
+            <select id="filter-category">
+              <option value="all">Все</option>
+              <option value="Женщинам">Женщинам</option>
+              <option value="Мужчинам">Мужчинам</option>
+              <option value="Унисекс">Унисекс</option>
+              <option value="Спорт">Спорт</option>
+              <option value="Базовые">Базовые</option>
+            </select>
+          </div>
+          <div class="filter-control">
+            <label for="filter-size">Размер</label>
+            <select id="filter-size">
+              <option value="all">Любой</option>
+              <option value="XS">XS</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </div>
+          <div class="filter-control">
+            <label for="filter-color">Цвет</label>
+            <select id="filter-color">
+              <option value="all">Любой</option>
+              <option value="черный">Черный</option>
+              <option value="белый">Белый</option>
+              <option value="серый">Серый</option>
+              <option value="хаки">Хаки</option>
+              <option value="молочный">Молочный</option>
+              <option value="синий">Синий</option>
+            </select>
+          </div>
+          <div class="filter-control" style="align-self: end">
+            <button id="reset-filters" class="btn">Сбросить фильтры</button>
+          </div>
+        </div>
+
+        <div class="layout-grid">
+          <div>
+            <div id="product-grid" class="product-grid"></div>
+          </div>
+          <aside class="cart-panel">
+            <div class="badge">Корзина</div>
+            <h3>Ваш выбор</h3>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+              <span>Сумма</span>
+              <span id="cart-total">0 ₽</span>
+            </div>
+            <a class="btn primary" href="cart.html">Перейти в корзину</a>
+          </aside>
+        </div>
+      </section>
+
+      <section>
+        <div class="catalog-head">
+          <h2>Готовые коллекции</h2>
+          <div class="pill">Комбинируйте вещи без долгих подборов</div>
+        </div>
+        <div id="collections" class="collections"></div>
+      </section>
+    </main>
+    <div id="footer-placeholder"></div>
+    <script src="scripts.js"></script>
+  </body>
+</html>

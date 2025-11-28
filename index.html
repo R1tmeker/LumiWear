@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LumiWear — интернет-магазин одежды</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <span class="tagline">Интернет-магазин одежды</span>
+            <h1>LumiWear. Базовый гардероб и смелые дропы</h1>
+            <p>
+              Подборка вещей для города, спорта и путешествий. Техничные ткани, точные силуэты и палитра, которая легко миксуется между собой.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#catalog">Смотреть каталог</a>
+              <a class="btn" href="about.html">О бренде</a>
+              <span class="pill">Made in EU</span>
+            </div>
+            <div class="metrics">
+              <div class="metric-card"><strong>150+</strong> моделей в наличии</div>
+              <div class="metric-card"><strong>48 ч</strong> доставка по РФ</div>
+              <div class="metric-card"><strong>14 дней</strong> на возврат</div>
+            </div>
+          </div>
+          <div class="surface-card">
+            <div class="badge">Главная подборка</div>
+            <h3 style="margin: 10px 0 6px">Capsule City</h3>
+            <p class="muted">Готовые сеты на неделю: от офиса до вечерних прогулок.</p>
+            <ul class="muted" style="padding-left: 18px; margin: 8px 0">
+              <li>диджитал-печать и водоотталкивающие пропитки</li>
+              <li>универсальные цвета: графит, молочный, хаки</li>
+              <li>поддерживаем размеры XS–XL</li>
+            </ul>
+            <a class="btn primary" href="catalog.html">Перейти в каталог</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog">
+        <div class="catalog-head">
+          <h2>Каталог</h2>
+          <div class="badge">Экспресс-доставка по России</div>
+          <div id="product-count" class="pill">0 товаров</div>
+        </div>
+        <div class="filters">
+          <div class="filter-control">
+            <label for="filter-category">Категория</label>
+            <select id="filter-category">
+              <option value="all">Все</option>
+              <option value="Женщинам">Женщинам</option>
+              <option value="Мужчинам">Мужчинам</option>
+              <option value="Унисекс">Унисекс</option>
+              <option value="Спорт">Спорт</option>
+              <option value="Базовые">Базовые</option>
+            </select>
+          </div>
+          <div class="filter-control">
+            <label for="filter-size">Размер</label>
+            <select id="filter-size">
+              <option value="all">Любой</option>
+              <option value="XS">XS</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </div>
+          <div class="filter-control">
+            <label for="filter-color">Цвет</label>
+            <select id="filter-color">
+              <option value="all">Любой</option>
+              <option value="черный">Черный</option>
+              <option value="белый">Белый</option>
+              <option value="серый">Серый</option>
+              <option value="хаки">Хаки</option>
+              <option value="молочный">Молочный</option>
+              <option value="синий">Синий</option>
+            </select>
+          </div>
+          <div class="filter-control" style="align-self: end">
+            <button id="reset-filters" class="btn">Сбросить фильтры</button>
+          </div>
+        </div>
+
+        <div class="layout-grid">
+          <div>
+            <div id="product-grid" class="product-grid"></div>
+          </div>
+          <aside class="cart-panel">
+            <div class="badge">Корзина</div>
+            <h3>Быстрый заказ</h3>
+            <div id="cart-items"></div>
+            <div class="cart-summary">
+              <span>Сумма</span>
+              <span id="cart-total">0 ₽</span>
+            </div>
+            <a class="btn primary" href="cart.html">Оформить</a>
+          </aside>
+        </div>
+      </section>
+
+      <section>
+        <div class="catalog-head">
+          <h2>Подборки недели</h2>
+          <div class="pill">Обновляем каждую пятницу</div>
+        </div>
+        <div id="collections" class="collections"></div>
+      </section>
+
+      <section>
+        <div class="catalog-head">
+          <h2>Лукбук</h2>
+          <div class="badge">Вдохновение</div>
+        </div>
+        <div id="lookbook" class="lookbook"></div>
+      </section>
+    </main>
+    <div id="footer-placeholder"></div>
+    <script src="scripts.js"></script>
+  </body>
+</html>

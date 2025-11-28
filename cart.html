@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корзина — LumiWear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+    <main class="page">
+      <section class="hero" style="margin-bottom: 18px">
+        <div class="hero-inner">
+          <div>
+            <span class="tagline">Корзина</span>
+            <h1>Проверьте заказ перед оплатой</h1>
+            <p class="muted">
+              Мы резервируем вещи на 30 минут. Доставим по РФ за 1–2 дня, по СНГ — за 4–6 дней. Возврат — 14 дней.
+            </p>
+          </div>
+          <div class="surface-card">
+            <div class="badge">Совет</div>
+            <p class="muted">Добавьте базовую футболку или носки, чтобы получить бесплатную доставку.</p>
+            <a class="btn" href="catalog.html">Вернуться в каталог</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cart-page" id="cart-page">
+        <div>
+          <div id="cart-page-items" class="cart-table"></div>
+        </div>
+        <aside class="surface-card">
+          <div class="badge">Итог</div>
+          <h3>Сумма заказа</h3>
+          <div class="cart-summary" style="margin: 12px 0">
+            <span>Всего</span>
+            <span id="cart-page-total">0 ₽</span>
+          </div>
+          <p class="muted">Доставка рассчитывается при оформлении. До бесплатной доставки осталось <strong>1 500 ₽</strong>.</p>
+          <div class="hero-actions" style="margin-top: 10px">
+            <a class="btn primary" href="#">Оформить заказ</a>
+            <a class="btn" href="index.html">Назад на главную</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <div id="footer-placeholder"></div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
